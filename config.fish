@@ -11,6 +11,7 @@ alias ls "eza --icons"
 alias la "eza -a --icons"
 alias l "eza -l --icons"
 alias ll "eza -l -a --icons"
+alias lt "eza -a --icons --tree --level=3"
 
 # ruby
 set -gx RUBY_CONFIGURE_OPTS "--with-zlib-dir=/opt/homebrew/opt/zlib --with-openssl-dir=/opt/homebrew/opt/openssl@1.1 --with-readline-dir=/opt/homebrew/opt/readline --with-libyaml-dir=/opt/homebrew/opt/libyaml"
